@@ -1,7 +1,7 @@
-# Rituraj Singh
+# Connect on:
 
 <p align="center">
-  <strong>Connect on: </strong>
+
 </p>
 
 <p align="center">
